@@ -6,9 +6,9 @@ Author: Twentig
 Author URI: https://twentig.com
 Description: Twentig One is a modern and powerful WordPress block theme designed for Full Site Editing. Featuring flexible templates, post formats, color presets, font pairings, and fluid typography & spacing, it’s the ideal foundation for any project. Pair it with the Twentig plugin for starter sites, patterns, and enhanced blocks to create a stunning website — no code needed.
 Requires at least: 6.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Version: 1.0.4
+Version: 1.0.5
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Domain Path: /languages
@@ -74,6 +74,7 @@ body {
 	-webkit-font-smoothing: antialiased;
 	font-feature-settings: "liga", "lnum";
 	--wp--preset--spacing--site-padding: var(--wp--style--root--padding-left);
+	--wp--preset--spacing--0: 0px;
 }
 
 /* Typography & content */

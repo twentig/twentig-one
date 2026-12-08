@@ -379,7 +379,19 @@
 			"gradient-hue": 45,
 			"title-width": "max(var(--wp--style--global--content-size), 62rem)"
 		},
-		"useRootPaddingAwareAlignments": true
+		"useRootPaddingAwareAlignments": true,
+		"blocks": {
+			"core/heading": {
+				"background": {
+					"backgroundClip": [ "text", "border-box" ]
+				}
+			},
+			"core/paragraph": {
+				"background": {
+					"backgroundClip": [ "text", "border-box" ]
+				}
+			}
+		}
 	},
 	"styles": {
 		"blocks": {

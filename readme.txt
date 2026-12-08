@@ -1,9 +1,9 @@
 === Twentig One ===
 Contributors: twentig
 Requires at least: 6.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -12,6 +12,12 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Twentig One is a modern and powerful WordPress block theme designed for Full Site Editing. Featuring flexible templates, post formats, color presets, font pairings, and fluid typography & spacing, it's the ideal foundation for any project. Pair it with the Twentig plugin for starter sites, patterns, and enhanced blocks to create a stunning website - no code needed.
 
 == Changelog ==
+
+= 1.0.5 - 2026-12-08 =
+
+* Add support for WordPress 7.2.
+* Add support for text-clipped backgrounds in Heading and Paragraph blocks.
+* Minor styling fixes.
 
 = 1.0.4 - 2026-10-14 =
 
